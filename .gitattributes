@@ -1,0 +1,10 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Binary assets - never touch line endings
+*.png  binary
+*.gif  binary
+*.ico  binary
+*.ttf  binary
+*.xcf  binary
+*.ora  binary

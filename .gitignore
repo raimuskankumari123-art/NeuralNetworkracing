@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDEs / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training logs are generated on every run (keep the folder, not the files)
+logs/*
+!logs/.gitkeep
+
+# Auto-generated learning-curve plots saved next to new runs
+run_*.png
